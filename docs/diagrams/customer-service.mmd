@@ -1,0 +1,46 @@
+erDiagram
+    CUSTOMERS ||--o{ APPOINTMENTS : makes
+    CUSTOMERS ||--o{ TREATMENT_RECORDS : has
+    CUSTOMERS ||--o{ CUSTOMER_PACKAGES : purchases
+    CUSTOMER_PACKAGES ||--o{ PACKAGE_REDEMPTIONS : uses
+
+    CUSTOMERS {
+        bigint id PK
+        varchar name
+        varchar phone
+        varchar email
+        text notes
+    }
+
+    APPOINTMENTS {
+        bigint id PK
+        bigint customer_id FK
+        bigint service_id
+        timestamp appointment_time
+        varchar status
+    }
+
+    TREATMENT_RECORDS {
+        bigint id PK
+        bigint customer_id FK
+        bigint appointment_id FK
+        text treatment_notes
+        date treatment_date
+    }
+
+    CUSTOMER_PACKAGES {
+        bigint id PK
+        bigint customer_id FK
+        bigint package_definition_id
+        int total_sessions
+        int remaining_sessions
+        decimal purchase_price
+        date expiry_date
+    }
+
+    PACKAGE_REDEMPTIONS {
+        bigint id PK
+        bigint customer_package_id FK
+        int sessions_used
+        timestamp redeemed_at
+    }

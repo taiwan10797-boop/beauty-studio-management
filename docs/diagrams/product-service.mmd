@@ -1,0 +1,48 @@
+erDiagram
+    PRODUCTS ||--o{ INVENTORY : has
+    PROMOTIONS ||--o{ PROMOTION_ITEMS : includes
+
+    PRODUCTS {
+        bigint id PK
+        varchar name
+        varchar sku
+        decimal price
+        boolean active
+    }
+
+    INVENTORY {
+        bigint id PK
+        bigint product_id FK
+        int quantity
+        int minimum_quantity
+    }
+
+    SERVICES {
+        bigint id PK
+        varchar name
+        decimal price
+        int duration_minutes
+    }
+
+    PACKAGE_DEFINITIONS {
+        bigint id PK
+        varchar name
+        decimal original_price
+        decimal sale_price
+        int total_sessions
+    }
+
+    PROMOTIONS {
+        bigint id PK
+        varchar name
+        varchar promotion_type
+        date start_date
+        date end_date
+    }
+
+    PROMOTION_ITEMS {
+        bigint id PK
+        bigint promotion_id FK
+        varchar item_type
+        bigint item_id
+    }
