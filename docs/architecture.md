@@ -160,7 +160,7 @@
 - Spring Boot
 - Spring Data JPA
 - Spring Boot Actuator
-- PostgreSQL
+- MySQL 8.4
 - Docker Compose
 - Maven
 - GitHub
@@ -170,7 +170,7 @@
 - 架構決策文件 v1
 - Monorepo 專案結構
 - 至少兩個可啟動的 Spring Boot 服務
-- Docker Compose 與 PostgreSQL
+- Docker Compose 與 MySQL 8.4
 - Volume 資料持久化
 - 核心 Entity 與 Repository
 - 關聯映射與測試資料

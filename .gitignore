@@ -1,0 +1,34 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Database backups
+backup/
+*.tar
+*.tar.gz
+*.sql
+*.dump
+
+# Local database files
+*.ibd
+*.ibdata
+*.frm
+
+# Local Postman settings
+.postman/
+postman/globals/

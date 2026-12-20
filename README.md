@@ -36,7 +36,7 @@
 - Java
 - Spring Boot
 - Spring Data JPA
-- PostgreSQL
+- MySQL 8.4
 - Docker Compose
 - GitHub
 - Spring AI（後續擴充）
